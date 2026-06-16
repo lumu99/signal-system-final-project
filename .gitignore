@@ -1,0 +1,56 @@
+# ==============================
+# Python virtual environment
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# Python cache files
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# ==============================
+# VS Code settings
+# ==============================
+.vscode/
+
+# ==============================
+# System files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.log
+
+# ==============================
+# Jupyter checkpoint files
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Report files: do not upload
+# ==============================
+report/
+reports/
+*.docx
+*.doc
+*.pdf
+
+# ==============================
+# Large media files not needed for GitHub
+# ==============================
+*.mp4
+*.avi
+*.mov
+*.mkv
