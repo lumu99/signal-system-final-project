@@ -1,0 +1,16 @@
+Task2 Step 03：频域阈值降噪参数记录
+==================================================
+原始音频：D:\A大学\大学课程\信号与系统\期末大作业\signal_final_project\task2_audio_signal\results\step01_read_audio\04_original_mono_audio.wav
+带噪音频：D:\A大学\大学课程\信号与系统\期末大作业\signal_final_project\task2_audio_signal\results\step02_add_noise\01_noisy_audio.wav
+采样率 sample_rate：48000 Hz
+音频时长：5.06 秒
+降噪方式：频域阈值降噪
+threshold_ratio：0.02
+suppression_factor：0.15
+幅度阈值 magnitude_threshold：57.11511993408203
+被衰减的频率点数量：114227
+降噪前 SNR：13.70 dB
+降噪后 SNR：15.71 dB
+
+效果说明：频域阈值降噪会抑制幅度较小、分布较随机的频率成分，从而减弱白噪声带来的背景沙沙声。
+由于该方法不是完全理想的噪声分离，降噪后可能会损失一部分细节，使音频听感略微变平滑或变闷。

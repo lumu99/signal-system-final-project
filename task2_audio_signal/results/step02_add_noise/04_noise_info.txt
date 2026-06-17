@@ -1,0 +1,11 @@
+Task2 Step 02：添加白噪声参数记录
+==================================================
+输入音频：D:\A大学\大学课程\信号与系统\期末大作业\signal_final_project\task2_audio_signal\results\step01_read_audio\04_original_mono_audio.wav
+采样率 sample_rate：48000 Hz
+音频时长：5.06 秒
+噪声类型：高斯白噪声
+噪声强度 noise_level：0.03
+随机种子 random_seed：42
+加噪后最大幅值：1.0
+
+效果说明：添加白噪声后，音频中会出现更明显的背景沙沙声；频谱图中表现为较宽频率范围内的随机成分增加。
