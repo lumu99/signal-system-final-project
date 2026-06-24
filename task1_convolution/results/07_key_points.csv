@@ -1,0 +1,13 @@
+﻿signal_name,point_type,x_coordinate,y_coordinate
+signal1_sampled,left_point,-5.0,0.007792207792207684
+signal1_sampled,right_point,5.0,0.054545454545454675
+signal1_sampled,highest_point,-0.1020408163265305,2.0337662337662334
+signal1_sampled,lowest_point,-3.7755102040816326,-0.051387679376017695
+signal2_sampled,left_point,-5.0,-0.011047295761414055
+signal2_sampled,right_point,5.0,-0.0019548712664225754
+signal2_sampled,highest_point,0.1020408163265305,1.324240187217351
+signal2_sampled,lowest_point,-2.3469387755102042,-0.9884829289730104
+convolution_result,left_point,-10.0,-1.7567923288757863e-05
+convolution_result,right_point,10.0,-2.1761090164258777e-05
+convolution_result,highest_point,0.408163265306122,2.356596253100472
+convolution_result,lowest_point,-2.040816326530612,-2.75572792783789
