@@ -71,13 +71,13 @@
 
 ### 🖱️ Task1：手绘信号与卷积结果
 
-| 手绘信号 1 | 手绘信号 2 |
-| ------ | ------ |
-|        |        |
+| 手绘信号 1                                                                                                                                                             | 手绘信号 2                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <a href="task1_convolution/results/01_signal1_handdraw.png"><img src="task1_convolution/results/01_signal1_handdraw.png" width="100%" alt="Signal 1 Handdraw"></a> | <a href="task1_convolution/results/02_signal2_handdraw.png"><img src="task1_convolution/results/02_signal2_handdraw.png" width="100%" alt="Signal 2 Handdraw"></a> |
 
-| 采样信号对比 | 卷积输出 |
-| ------ | ---- |
-|        |      |
+| 采样信号对比                                                                                                                                                         | 卷积输出                                                                                                                                                                    |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <a href="task1_convolution/results/05_sampled_signals.png"><img src="task1_convolution/results/05_sampled_signals.png" width="100%" alt="Sampled Signals"></a> | <a href="task1_convolution/results/06_convolution_result.png"><img src="task1_convolution/results/06_convolution_result.png" width="100%" alt="Convolution Result"></a> |
 
 Task1 的核心思想是：
 先把手绘曲线变成离散采样点，再对两组采样序列进行卷积计算，从而直观看到“两个信号滑动重叠累加”后的输出结果。
@@ -106,13 +106,13 @@ Task1 的核心思想是：
 
 ### 🖼️ Task3：图像傅里叶频域滤波
 
-| 原始图像 | 灰度图 | 傅里叶频谱 |
-| ---- | --- | ----- |
-|      |     |       |
+| 原始图像                                                                                                                                                                                      | 灰度图                                                                                                                                                                           | 傅里叶频谱                                                                                                                                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <a href="task3_image_signal/results/final_results/01_original_image.png"><img src="task3_image_signal/results/final_results/01_original_image.png" width="100%" alt="Original Image"></a> | <a href="task3_image_signal/results/final_results/02_gray_image.png"><img src="task3_image_signal/results/final_results/02_gray_image.png" width="100%" alt="Gray Image"></a> | <a href="task3_image_signal/results/final_results/03_fourier_spectrum.png"><img src="task3_image_signal/results/final_results/03_fourier_spectrum.png" width="100%" alt="Fourier Spectrum"></a> |
 
-| 低通滤波结果 | 高通滤波结果 |
-| ------ | ------ |
-|        |        |
+| 低通滤波结果                                                                                                                                                                                    | 高通滤波结果                                                                                                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <a href="task3_image_signal/results/final_results/06_lowpass_result.png"><img src="task3_image_signal/results/final_results/06_lowpass_result.png" width="100%" alt="Lowpass Result"></a> | <a href="task3_image_signal/results/final_results/09_highpass_result.png"><img src="task3_image_signal/results/final_results/09_highpass_result.png" width="100%" alt="Highpass Result"></a> |
 
 低通滤波主要保留图像中的低频信息，使图像更加平滑；高通滤波主要保留高频信息，使边缘和轮廓更加明显。
 
@@ -428,7 +428,7 @@ Task3 更适合用来理解“图像频率成分”与“图像视觉效果”�
 
 如果这个项目对你有帮助，可以基于它继续扩展更多信号与系统实验。
 
-欢迎大家在项目中提出问题或分享想法，可以通过 [Issues](https://github.com/lumu99/signal-system-final-project/issues) 进行讨论；如果你觉得这个项目对你有帮助，也欢迎点一个 ⭐ 支持一下！
+欢迎大家在项目中提出问题或分享想法，可以通过 [Issues](https://github.com/lumu99/signal-system-final-project/issues) 进行讨论；如果你觉得这个项目对你有帮助，也欢迎点一个 [⭐ Star](https://github.com/lumu99/signal-system-final-project) 支持一下！
 
 <p align="center">
   <b>让信号不只停留在公式里，而是可以被看见、听见和操作。</b>
